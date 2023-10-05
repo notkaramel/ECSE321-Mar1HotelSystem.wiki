@@ -2,7 +2,12 @@
 
 Welcome to Fall 2023 ECSE 321's Group 05 wiki!
 
-## Project Overview
+# Project Overview
+
+This repository contains the software for the Mar-1 Hotel System, 
+
+This project is currently in progress, with an expected delivery date of December 5th. It is being developed by a wonderful team of 6 developers (see table below). Its goal is to provide a hotel with a web app to facilitate the running of their business. This app provides services to the manager, employees, and guests of the hotel, providing a seamless experience for all parties!
+
 
 ## The developer team
 | Name | Program - Year | GitHub Profile |
@@ -14,46 +19,9 @@ Welcome to Fall 2023 ECSE 321's Group 05 wiki!
 | Lucas Pacicco | Eletrical Eng. - U3 | [Lucaspac5](https://github.com/Lucaspac5) |
 | Zi Xu Liu | Computer Eng. - U2 | [ARandomPi](https://github.com/ARandomPi) |
 
-## Project structure
-```bash
-.
-├── backend # The backend of the project
-│   ├── build.gradle
-│   ├── gradle
-│   │   └── wrapper
-│   │       ├── gradle-wrapper.jar
-│   │       └── gradle-wrapper.properties
-│   ├── gradlew
-│   ├── gradlew.bat
-│   ├── HELP.md
-│   ├── settings.gradle
-│   └── src
-│       ├── main
-│       │   ├── java/ca/mcgill/ecse321/MarwaanHotelSystem
-│       │   │   └── MarwaanHotelSystemApplication.java # Main app
-│       │   └── resources
-│       │       ├── application.properties # App configuration 
-│       │       ├── .env # Database variables 
-│       │       ├── static
-│       │       └── templates
-│       └── test/java/ca/mcgill/ecse321/MarwaanHotelSystem
-│           └── MarwaanHotelSystemApplicationTests.java # Test file
-├── documentation # Documentation: UML diagrams, Umple code, etc.
-│   ├── README.md
-│   ├── UMLCodes
-│   │   ├── # PlantUML, Umple code
-│   │   ├── UseCaseDiagram.plantuml
-│   │   ├── DomainModel.ump
-│   │   └── ...
-│   └── UMLDiagrams
-│       ├── # Figures (PNG, JPG, SVG format)
-│       ├── UseCaseDiagram.png
-│       └── ...
-├── frontend # The frontend of the project
-│   ├── index.html
-│   ├── package.json
-│   ├── package-lock.json
-│   └── README.md
-├── LICENSE
-└── README.md
-```
+
+#Deliverable 1
+<a href="https://github.com/McGill-ECSE321-Fall2023/project-group-05/wiki/1.-Deliverable-1#domain-model">Domain Model</a>\
+
+
+
