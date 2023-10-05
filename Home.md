@@ -1,32 +1,8 @@
-# Marwaan's Hotel System - MHS
+# Mar-1 Hotel System - MHS
 
 Welcome to Fall 2023 ECSE 321's Group 05 wiki!
 
-## Getting started
-```bash
-# Clone the repository using HTTPS
-git clone https://github.com/McGill-ECSE321-Fall2023/project-group-05.git
-
-# Clone the repository using SSH
-git clone git@github.com:McGill-ECSE321-Fall2023/project-group-05.git
-```
-
-- In the `backend/src/main/resources/` folder, add a `.env` file with the following fields:
-```env
-USERNAME=
-PORT=
-HOST=
-DATABASE=
-PASSWORD=
-```
-- For example, the default setting from the tutorial:
-```env
-USERNAME=postgres
-PORT=5432
-HOST=localhost
-DATABASE=event_registration # it should be your hotel system database
-PASSWORD= # your postgresql password
-```
+## Project Overview
 
 ## The developer team
 | Name | Program - Year | GitHub Profile |
