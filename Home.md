@@ -79,5 +79,5 @@ PASSWORD= # your postgresql password
 │   ├── package-lock.json
 │   └── README.md
 ├── LICENSE
-└── README.md # This document
+└── README.md
 ```
