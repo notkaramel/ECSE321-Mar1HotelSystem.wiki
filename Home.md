@@ -23,7 +23,10 @@ This project is currently in progress, with an expected delivery date of Decembe
 # Deliverable 1
 
 <a href="https://github.com/McGill-ECSE321-Fall2023/project-group-05/wiki/1.-Deliverable-1#domain-model">Domain Model</a>
+
 <a href="https://github.com/McGill-ECSE321-Fall2023/project-group-05/wiki/1.-Deliverable-1#requirements">Requirements</a>
+
 <a href="https://github.com/McGill-ECSE321-Fall2023/project-group-05/wiki/1.-Deliverable-1#use-case-diagrams">Use Case Diagrams</a>
+
 <a href="https://github.com/McGill-ECSE321-Fall2023/project-group-05/wiki/1.-Deliverable-1#project-management">Project Management</a>
 
